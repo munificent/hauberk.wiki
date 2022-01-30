@@ -30,7 +30,8 @@ Their roles have not been fully described.
 # Play
 
 While the getting started document does describe the progress of play well enough, it is worth pointing out a few more things to take note of. At the hero screen, which shows a village of eight houses, note that the top left house has a set of stairs as its doorway. This is allows you to descend to a level for adventure. It is also the glyph you need to recognize to exit a level, which you'd do by pressing `q` while your `@` is on top of the `▤`. You can kind of see all these glyphs in this png:
-![font glyphs](https://munificent.github.io/hauberk/font_16_20.png)
+
+![font glyphs](https://munificent.github.io/hauberk/font_16_20.png)  
 You can see doorways in the first line, item images in the fifth and sixth lines and the stairs in the middle of the bottom line.
 
 ## Skills
